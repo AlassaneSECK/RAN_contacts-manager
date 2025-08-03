@@ -12,9 +12,6 @@ public class Contact {
         this.email = email;
         this.phone = phone;
     }
-    public Contact() {
-
-    }
     public String getFirstName() {
         return firstName;
     }

@@ -11,7 +11,7 @@ public class Main {
         String lastname;
         String email;
         String phone;
-        ArrayList<Contact> contacts = new ArrayList<>();;
+        ArrayList<Contact> contacts = new ArrayList<>();
         Contact contact;
         Scanner input = new Scanner(System.in);
         while(true){
@@ -38,7 +38,7 @@ public class Main {
                     phone = input.nextLine();
                     contact = new Contact(firstname,lastname,email,phone);
                     contacts.add(contact);
-                    System.out.println(contact.toString());
+                    System.out.println(contact);
                     break;
                 case 2:
                     System.out.println("-- YOUR CONTACTS --");
@@ -52,7 +52,7 @@ public class Main {
                     System.out.println("Contacts found : ");
                     for(Contact c : contacts){
                         if(c.getFirstName().equalsIgnoreCase(firstname)){
-                            System.out.println(c.toString() + "\n");
+                            System.out.println(c + "\n");
                         }
                     }
                     break;
@@ -65,7 +65,7 @@ public class Main {
                         Contact c = it.next();
                         if(c.getFirstName().equalsIgnoreCase(firstname)){
                             it.remove();
-                            System.out.println(c.toString());
+                            System.out.println(c);
                             System.out.println("-- IS DELETED --");
                         }
                     }
